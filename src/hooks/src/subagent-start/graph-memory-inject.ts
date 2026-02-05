@@ -5,7 +5,7 @@
  * Injects graph-based memory context before agent spawn.
  * Always runs - knowledge graph requires no configuration.
  *
- * Part of ork-memory-graph plugin.
+ * Part of OrchestKit memory system.
  *
  * Version: 1.0.0 (split from agent-memory-inject.ts)
  */

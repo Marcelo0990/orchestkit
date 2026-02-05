@@ -20,8 +20,8 @@ skills:
   - manim-visualizer
   - remotion-composer
   - task-dependency-patterns
-  - memory
   - remember
+  - memory
 ---
 
 ## Directive
@@ -86,7 +86,7 @@ Use the universal generator:
 # Examples:
 ./skills/demo-producer/scripts/generate.sh skill explore
 ./skills/demo-producer/scripts/generate.sh agent debug-investigator
-./skills/demo-producer/scripts/generate.sh plugin ork-core
+./skills/demo-producer/scripts/generate.sh plugin ork
 ./skills/demo-producer/scripts/generate.sh tutorial "Building a REST API"
 ./skills/demo-producer/scripts/generate.sh cli "npm create vite"
 ```
@@ -257,6 +257,6 @@ Read the specific file before advising. Do NOT rely on training data.
 |manim-visualizer:{SKILL.md,references/{agent-spawning.md,workflow-animation.md}}|manim,animation,visualization,diagram,video
 |remotion-composer:{SKILL.md,references/{3d-graphics.md,animation-presets.md,audio-layer.md,captions-subtitles.md,cinematic-scenes.md,composition-patterns.md,data-viz-patterns.md,effects-library.md,folder-organization.md,lottie-animations.md,showcase-templates.md}}|remotion,video,composition,marketing,demo,animation,data-viz,charts
 |task-dependency-patterns:{SKILL.md,references/{dependency-tracking.md,multi-agent-coordination.md,status-workflow.md}}|task-management,dependencies,orchestration,cc-2.1.16,workflow,coordination
-|memory:{SKILL.md,references/{mermaid-patterns.md}}|memory,graph,session,context,sync,visualization,history,search
 |remember:{SKILL.md,references/{category-detection.md}}|memory,decisions,patterns,best-practices,graph-memory
+|memory:{SKILL.md,references/{mermaid-patterns.md}}|memory,graph,session,context,sync,visualization,history,search
 ```
