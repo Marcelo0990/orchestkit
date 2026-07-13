@@ -18,7 +18,6 @@
 
 <p align="center">
   <a href="https://orchestkit.vercel.app/"><strong>Explore the Docs →</strong></a> ·
-  <a href="https://chat.whatsapp.com/Krraz7LhB951K7nQfC08B2"><strong>OrchestKit Users Group →</strong></a><br>
   <sub>Skill browser, demo gallery, setup wizard</sub>
 </p>
 
@@ -229,24 +228,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for details.
 
 [Full Changelog →](https://orchestkit.vercel.app/docs/changelog)
 
----
-
-## Community
-
-Join the **Code with Yonatan** community for AI dev tips, OrchestKit support, and connecting with other builders:
-
-| Group | Link |
-|-------|------|
-| **Community** (all channels) | [Join on WhatsApp](https://chat.whatsapp.com/IKgu1xuvKNXHikJ4Qeotpk) |
-| **AI Dev (EN)** | [English Group](https://chat.whatsapp.com/CFAQoyGl2rp4P3JHcwC9Uu) |
-| **יש לך AI?** | [Hebrew Group](https://chat.whatsapp.com/BC4QoLEUNR76ygZwyrgZZT) |
-| **OrchestKit Users** | [Support & Showcase](https://chat.whatsapp.com/Krraz7LhB951K7nQfC08B2) |
-
----
-
 <div align="center">
-
-**[Docs](https://orchestkit.vercel.app/)** · **[Issues](https://github.com/yonatangross/orchestkit/issues)** · **[Discussions](https://github.com/yonatangross/orchestkit/discussions)** · **[Community](https://chat.whatsapp.com/IKgu1xuvKNXHikJ4Qeotpk)**
 
 MIT License · [@cocode09](https://github.com/cocode09)
 
