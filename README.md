@@ -248,6 +248,6 @@ Join the **Code with Yonatan** community for AI dev tips, OrchestKit support, an
 
 **[Docs](https://orchestkit.vercel.app/)** · **[Issues](https://github.com/yonatangross/orchestkit/issues)** · **[Discussions](https://github.com/yonatangross/orchestkit/discussions)** · **[Community](https://chat.whatsapp.com/IKgu1xuvKNXHikJ4Qeotpk)**
 
-MIT License · [@yonatangross](https://github.com/yonatangross)
+MIT License · [@cocode09](https://github.com/cocode09)
 
 </div>
